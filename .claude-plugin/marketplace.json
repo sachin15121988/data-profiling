@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "data-profiling",
+  "description": "Team marketplace for the data profiler plugin.",
+  "owner": {
+    "name": "Data engineering team"
+  },
+  "plugins": [
+    {
+      "name": "data-profiler",
+      "source": "./",
+      "description": "Profile data files for data engineering projects: column types, nulls, distinct values, outliers, duplicates and quality findings, delivered as a shareable report. Ships a data-profiling skill and a data-profiling agent.",
+      "version": "0.2.0",
+      "keywords": ["data-profiling", "data-quality", "data-engineering"]
+    }
+  ]
+}
