@@ -25,7 +25,8 @@ from pathlib import Path
 
 import pandas as pd
 
-TOOL_VERSION = "0.1.0"
+TOOL_VERSION = "0.2.0"
+SCHEMA_VERSION = "1.0.0"    # version of the profile.json contract, see docs/profile.schema.json
 SAMPLE_VALUES = 5          # example values shown per column
 TOP_VALUES = 10            # most frequent values shown per column
 HIGH_NULL_PCT = 20.0       # flag columns with at least this % nulls
@@ -392,6 +393,7 @@ def main(argv=None) -> int:
             print(f"[error] {path}: {exc}", file=sys.stderr)
 
     run = {
+        "schema_version": SCHEMA_VERSION,
         "generated_at": datetime.now().isoformat(timespec="seconds"),
         "tool_version": TOOL_VERSION,
         "datasets": datasets,

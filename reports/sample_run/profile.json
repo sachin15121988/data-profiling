@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-12-14T17:35:31",
-  "tool_version": "0.1.0",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-14T17:58:00",
+  "tool_version": "0.2.0",
   "datasets": [
     {
       "name": "sample_customers",

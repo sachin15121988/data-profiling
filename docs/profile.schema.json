@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sachin15121988/data-profiling/docs/profile.schema.json",
+  "title": "Data profile contract",
+  "description": "Contract for profile.json written by tools/profile_data.py. Consumers (validation, monitoring and model agents) must check schema_version before reading. Within a major version, new optional fields may be added; consumers must ignore unknown fields.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "tool_version", "datasets", "errors"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+      "description": "Version of this contract (semver). Major bump = breaking change."
+    },
+    "generated_at": { "type": "string", "description": "Local time, ISO 8601, seconds precision." },
+    "tool_version": { "type": "string", "description": "Version of profile_data.py that wrote the file." },
+    "datasets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/dataset" }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file", "error"],
+        "properties": {
+          "file": { "type": "string" },
+          "error": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "dataset": {
+      "type": "object",
+      "required": ["name", "rows", "columns_count", "memory_mb", "duplicate_rows", "dataset_issues", "column_names", "preview", "columns"],
+      "properties": {
+        "name": { "type": "string", "description": "File name, or 'file / sheet' for Excel." },
+        "rows": { "type": "integer", "minimum": 0 },
+        "columns_count": { "type": "integer", "minimum": 0 },
+        "memory_mb": { "type": "number", "minimum": 0 },
+        "duplicate_rows": { "type": "integer", "minimum": 0 },
+        "dataset_issues": { "type": "array", "items": { "type": "string" } },
+        "column_names": { "type": "array", "items": { "type": "string" } },
+        "preview": {
+          "type": "array",
+          "description": "Raw first rows. Contains real values: treat as sensitive.",
+          "items": { "type": "array" }
+        },
+        "columns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/column" }
+        }
+      }
+    },
+    "column": {
+      "type": "object",
+      "required": ["name", "dtype", "inferred_type", "rows", "nulls", "null_pct", "distinct", "distinct_pct", "sample_values", "stats", "top_values", "issues", "notes"],
+      "properties": {
+        "name": { "type": "string" },
+        "dtype": { "type": "string", "description": "Native pandas dtype." },
+        "inferred_type": {
+          "type": "string",
+          "enum": ["text", "categorical", "boolean", "numeric", "numeric_as_text", "datetime", "datetime_as_text", "empty"]
+        },
+        "rows": { "type": "integer", "minimum": 0 },
+        "nulls": { "type": "integer", "minimum": 0 },
+        "null_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "distinct": { "type": "integer", "minimum": 0 },
+        "distinct_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "sample_values": { "type": "array", "description": "Raw values. Sensitive." },
+        "stats": { "type": "object", "description": "Type-specific: length stats for text, min/max/quartiles for numeric, min/max for dates." },
+        "top_values": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "description": "[value, count, pct]"
+          }
+        },
+        "issues": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

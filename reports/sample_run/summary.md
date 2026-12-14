@@ -1,5 +1,5 @@
 # Data profile summary
-Generated 2026-12-14T17:35:31 · profiler v0.1.0
+Generated 2026-12-14T17:58:00 · profiler v0.2.0
 
 ## sample_customers
 - Rows: 30

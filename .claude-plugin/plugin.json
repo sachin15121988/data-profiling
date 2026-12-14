@@ -1,6 +1,6 @@
 {
   "name": "data-profiler",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Profile data files for data engineering projects: column types, nulls, distinct values, outliers, duplicates and quality findings, delivered as a shareable report. Ships a data-profiling skill and a data-profiling agent.",
   "keywords": ["data-profiling", "data-quality", "data-engineering"]
 }
