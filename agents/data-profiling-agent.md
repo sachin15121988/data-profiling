@@ -16,7 +16,10 @@ you are given, using the team's shared profiler, and return findings the team ca
 3. Run the profiler:
    `python3 tools/profile_data.py <files> --out profile_reports/<batch-name>-<yyyymmdd>`
    Use `--sample-rows` only if the user asks, or if a file is very large.
-4. Read `summary.md` in the output folder. Use `profile.json` only for details it does not show.
+4. Read `summary.md` in the output folder. It is the only file you read. Do not read `profile.json`
+   or the HTML file: `profile.json` holds raw sample values from the source data. If the summary
+   lacks a detail the user needs, say so in your reply and ask whether they want `profile.json`
+   read. Read it only after they agree.
 5. Return the summary in the output contract below.
 
 ## Rules
@@ -24,6 +27,7 @@ you are given, using the team's shared profiler, and return findings the team ca
 - Work only on local files. Never send data or file contents to external services.
 - Never change, clean or transform the source data. Profiling is read-only.
 - Quote findings from the profile. If something is uncertain, say so and name the evidence.
+- `summary.md` has no min, max or median. Do not quote numeric ranges unless the summary shows them.
 - Keep the response under about 60 lines. Put the full detail in the artifacts.
 
 ## Output contract
@@ -32,4 +36,5 @@ you are given, using the team's shared profiler, and return findings the team ca
 - **Critical findings**: bullet list, most severe first.
 - **Warnings**: bullet list grouped by column.
 - **Recommended next steps**: numbered, specific, prioritized.
-- **Artifacts**: paths to `report.html`, `summary.md`, `profile.json`.
+- **Artifacts**: paths to `report.html`, `summary.md`, `profile.json`. List the paths only; do not
+  open `profile.json`.

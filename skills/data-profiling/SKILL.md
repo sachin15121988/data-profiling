@@ -19,8 +19,10 @@ write ad-hoc profiling code unless the tool fails and the failure is explained t
    python3 tools/profile_data.py <file1> <file2> --out profile_reports/<short-name>-<yyyymmdd>
    ```
    Add `--sample-rows 500000` for very large files.
-4. **Read `summary.md`** in the output folder. For detail, read `profile.json`. Do not read the
-   HTML file, since it is for humans.
+4. **Read `summary.md`** in the output folder. It is the only file you read. Do not read
+   `profile.json` or the HTML file. `profile.json` holds raw sample values from the source data, and
+   the HTML is for humans. If the summary does not contain a detail the user needs, say so and ask
+   whether they want you to read `profile.json`. Read it only after they agree.
 5. **Report back** using the output contract below. Quote the real findings. Do not invent statistics.
 6. **Suggest next steps** (cast types, dedupe, add validation rules, check keys). Do not change or
    transform the data unless the user asks.
@@ -36,10 +38,13 @@ Respond with these sections, in this order:
    whitespace, invalid emails, inconsistent boolean encodings, constant columns.
 4. **Column notes**: a short table of inferred type and key stats for the important columns.
 5. **Recommended next steps**: specific, prioritized actions.
-6. **Artifacts**: the paths to `report.html`, `summary.md` and `profile.json`.
+6. **Artifacts**: the paths to `report.html`, `summary.md` and `profile.json`. List the paths only.
+   Do not open `profile.json`.
 
 ## Notes
 
+- `summary.md` has types, null rates, distinct counts and findings, but not min, max or median. Keep
+  column notes to what the summary shows.
 - Inferred types are heuristics. Say so when a type looks wrong, and mention the column and the
   evidence.
 - Excel files produce one dataset per sheet. Name them in the output as `file / sheet`.
