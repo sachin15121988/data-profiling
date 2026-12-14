@@ -1,0 +1,629 @@
+{
+  "generated_at": "2026-12-14T17:35:31",
+  "tool_version": "0.1.0",
+  "datasets": [
+    {
+      "name": "sample_customers",
+      "rows": 30,
+      "columns_count": 11,
+      "memory_mb": 0.004,
+      "duplicate_rows": 0,
+      "dataset_issues": [],
+      "column_names": [
+        "customer_id",
+        "full_name",
+        "email",
+        "signup_date",
+        "country",
+        "age",
+        "annual_income",
+        "plan",
+        "loyalty_points",
+        "is_active",
+        "phone"
+      ],
+      "columns": [
+        {
+          "name": "customer_id",
+          "dtype": "str",
+          "inferred_type": "text",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 30,
+          "distinct_pct": 100.0,
+          "sample_values": [
+            "C001",
+            "C002",
+            "C003",
+            "C004",
+            "C005"
+          ],
+          "stats": {
+            "min_length": 4,
+            "max_length": 4,
+            "avg_length": 4.0
+          },
+          "top_values": [
+            [
+              "C001",
+              1,
+              3.33
+            ],
+            [
+              "C002",
+              1,
+              3.33
+            ],
+            [
+              "C003",
+              1,
+              3.33
+            ],
+            [
+              "C004",
+              1,
+              3.33
+            ],
+            [
+              "C005",
+              1,
+              3.33
+            ],
+            [
+              "C006",
+              1,
+              3.33
+            ],
+            [
+              "C007",
+              1,
+              3.33
+            ],
+            [
+              "C008",
+              1,
+              3.33
+            ],
+            [
+              "C009",
+              1,
+              3.33
+            ],
+            [
+              "C010",
+              1,
+              3.33
+            ]
+          ],
+          "issues": [],
+          "notes": [
+            "Unique on every row: candidate key"
+          ]
+        },
+        {
+          "name": "full_name",
+          "dtype": "str",
+          "inferred_type": "text",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 29,
+          "distinct_pct": 96.67,
+          "sample_values": [
+            "Asha Verma",
+            "Ravi Kumar",
+            "Meera Nair",
+            " Arjun Mehta ",
+            "Sara Khan"
+          ],
+          "stats": {
+            "min_length": 8,
+            "max_length": 13,
+            "avg_length": 10.5
+          },
+          "top_values": [
+            [
+              "Asha Verma",
+              2,
+              6.67
+            ],
+            [
+              "Ravi Kumar",
+              1,
+              3.33
+            ],
+            [
+              "Meera Nair",
+              1,
+              3.33
+            ],
+            [
+              " Arjun Mehta ",
+              1,
+              3.33
+            ],
+            [
+              "Sara Khan",
+              1,
+              3.33
+            ],
+            [
+              "John Smith",
+              1,
+              3.33
+            ],
+            [
+              "Priya Iyer",
+              1,
+              3.33
+            ],
+            [
+              "Tom Brown",
+              1,
+              3.33
+            ],
+            [
+              "Lina Haddad",
+              1,
+              3.33
+            ],
+            [
+              "Vikram Rao",
+              1,
+              3.33
+            ]
+          ],
+          "issues": [
+            "1 values have leading/trailing whitespace"
+          ],
+          "notes": []
+        },
+        {
+          "name": "email",
+          "dtype": "str",
+          "inferred_type": "text",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 29,
+          "distinct_pct": 96.67,
+          "sample_values": [
+            "asha.verma@example.com",
+            "ravi.kumar@example.com",
+            "meera.nair@example",
+            "arjun.mehta@example.com",
+            "sara.khan@example.com"
+          ],
+          "stats": {
+            "min_length": 18,
+            "max_length": 25,
+            "avg_length": 22.3
+          },
+          "top_values": [
+            [
+              "asha.verma@example.com",
+              2,
+              6.67
+            ],
+            [
+              "ravi.kumar@example.com",
+              1,
+              3.33
+            ],
+            [
+              "meera.nair@example",
+              1,
+              3.33
+            ],
+            [
+              "arjun.mehta@example.com",
+              1,
+              3.33
+            ],
+            [
+              "sara.khan@example.com",
+              1,
+              3.33
+            ],
+            [
+              "john.smith@example.com",
+              1,
+              3.33
+            ],
+            [
+              "priya.iyer@example.com",
+              1,
+              3.33
+            ],
+            [
+              "tom.brown@example.com",
+              1,
+              3.33
+            ],
+            [
+              "lina.haddad@example.com",
+              1,
+              3.33
+            ],
+            [
+              "vikram.rao@example.com",
+              1,
+              3.33
+            ]
+          ],
+          "issues": [
+            "1 values are not valid email format"
+          ],
+          "notes": []
+        },
+        {
+          "name": "signup_date",
+          "dtype": "str",
+          "inferred_type": "datetime_as_text",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 29,
+          "distinct_pct": 96.67,
+          "sample_values": [
+            "2023-01-15",
+            "15/02/2023",
+            "2023-03-09",
+            "2023-03-21",
+            "March 4 2023"
+          ],
+          "stats": {
+            "min": "2023-01-15 00:00:00",
+            "max": "2024-05-14 00:00:00"
+          },
+          "top_values": [],
+          "issues": [
+            "Dates stored as text: cast to date type"
+          ],
+          "notes": []
+        },
+        {
+          "name": "country",
+          "dtype": "str",
+          "inferred_type": "categorical",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 4,
+          "distinct_pct": 13.33,
+          "sample_values": [
+            "India",
+            "India",
+            "India",
+            "India",
+            "UAE"
+          ],
+          "stats": {
+            "min_length": 2,
+            "max_length": 5,
+            "avg_length": 3.9
+          },
+          "top_values": [
+            [
+              "India",
+              15,
+              50.0
+            ],
+            [
+              "USA",
+              6,
+              20.0
+            ],
+            [
+              "UAE",
+              5,
+              16.67
+            ],
+            [
+              "UK",
+              4,
+              13.33
+            ]
+          ],
+          "issues": [],
+          "notes": []
+        },
+        {
+          "name": "age",
+          "dtype": "int64",
+          "inferred_type": "numeric",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 24,
+          "distinct_pct": 80.0,
+          "sample_values": [
+            "34",
+            "41",
+            "29",
+            "250",
+            "38"
+          ],
+          "stats": {
+            "min": -3.0,
+            "max": 250.0,
+            "mean": 42.9,
+            "std": 40.5338,
+            "p25": 31.0,
+            "median": 35.5,
+            "p75": 41.75,
+            "zeros": 0,
+            "negatives": 1,
+            "outliers_iqr": 2
+          },
+          "top_values": [],
+          "issues": [
+            "2 outliers outside IQR fences"
+          ],
+          "notes": []
+        },
+        {
+          "name": "annual_income",
+          "dtype": "float64",
+          "inferred_type": "numeric",
+          "rows": 30,
+          "nulls": 3,
+          "null_pct": 10.0,
+          "distinct": 26,
+          "distinct_pct": 96.3,
+          "sample_values": [
+            "85000.0",
+            "120000.0",
+            "64000.0",
+            "95000.0",
+            "150000.0"
+          ],
+          "stats": {
+            "min": 58000.0,
+            "max": 150000.0,
+            "mean": 90961.5385,
+            "std": 23942.3988,
+            "p25": 72500.0,
+            "median": 86000.0,
+            "p75": 100250.0,
+            "zeros": 0,
+            "negatives": 0,
+            "outliers_iqr": 2
+          },
+          "top_values": [],
+          "issues": [
+            "1 infinite values (inf / -inf)",
+            "2 outliers outside IQR fences"
+          ],
+          "notes": []
+        },
+        {
+          "name": "plan",
+          "dtype": "str",
+          "inferred_type": "categorical",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 4,
+          "distinct_pct": 13.33,
+          "sample_values": [
+            "Gold",
+            "Silver",
+            "Gold",
+            "Bronze",
+            "Silver"
+          ],
+          "stats": {
+            "min_length": 4,
+            "max_length": 7,
+            "avg_length": 5.3
+          },
+          "top_values": [
+            [
+              "Gold",
+              11,
+              36.67
+            ],
+            [
+              "Bronze",
+              10,
+              33.33
+            ],
+            [
+              "Silver",
+              8,
+              26.67
+            ],
+            [
+              " Silver",
+              1,
+              3.33
+            ]
+          ],
+          "issues": [
+            "1 values have leading/trailing whitespace"
+          ],
+          "notes": []
+        },
+        {
+          "name": "loyalty_points",
+          "dtype": "float64",
+          "inferred_type": "numeric",
+          "rows": 30,
+          "nulls": 1,
+          "null_pct": 3.33,
+          "distinct": 28,
+          "distinct_pct": 96.55,
+          "sample_values": [
+            "1200.0",
+            "450.0",
+            "980.0",
+            "300.0",
+            "610.0"
+          ],
+          "stats": {
+            "min": 90.0,
+            "max": 2200.0,
+            "mean": 799.3103,
+            "std": 609.982,
+            "p25": 240.0,
+            "median": 610.0,
+            "p75": 1200.0,
+            "zeros": 0,
+            "negatives": 0,
+            "outliers_iqr": 0
+          },
+          "top_values": [],
+          "issues": [],
+          "notes": []
+        },
+        {
+          "name": "is_active",
+          "dtype": "str",
+          "inferred_type": "categorical",
+          "rows": 30,
+          "nulls": 0,
+          "null_pct": 0.0,
+          "distinct": 3,
+          "distinct_pct": 10.0,
+          "sample_values": [
+            "Y",
+            "Y",
+            "N",
+            "Y",
+            "Y"
+          ],
+          "stats": {
+            "min_length": 1,
+            "max_length": 3,
+            "avg_length": 1.1
+          },
+          "top_values": [
+            [
+              "Y",
+              22,
+              73.33
+            ],
+            [
+              "N",
+              7,
+              23.33
+            ],
+            [
+              "yes",
+              1,
+              3.33
+            ]
+          ],
+          "issues": [
+            "Inconsistent boolean encodings: n, y, yes"
+          ],
+          "notes": []
+        },
+        {
+          "name": "phone",
+          "dtype": "float64",
+          "inferred_type": "numeric",
+          "rows": 30,
+          "nulls": 23,
+          "null_pct": 76.67,
+          "distinct": 6,
+          "distinct_pct": 85.71,
+          "sample_values": [
+            "9876500001.0",
+            "9876500007.0",
+            "9876500010.0",
+            "9876500020.0",
+            "9876500001.0"
+          ],
+          "stats": {
+            "min": 9876500001.0,
+            "max": 9876500028.0,
+            "mean": 9876500012.8571,
+            "std": 10.854,
+            "p25": 9876500004.0,
+            "median": 9876500010.0,
+            "p75": 9876500021.5,
+            "zeros": 0,
+            "negatives": 0,
+            "outliers_iqr": 0
+          },
+          "top_values": [],
+          "issues": [
+            "High null rate (76.7%)"
+          ],
+          "notes": []
+        }
+      ],
+      "preview": [
+        [
+          "C001",
+          "Asha Verma",
+          "asha.verma@example.com",
+          "2023-01-15",
+          "India",
+          "34",
+          "85000.0",
+          "Gold",
+          "1200.0",
+          "Y",
+          "9876500001.0"
+        ],
+        [
+          "C002",
+          "Ravi Kumar",
+          "ravi.kumar@example.com",
+          "15/02/2023",
+          "India",
+          "41",
+          "120000.0",
+          "Silver",
+          "450.0",
+          "Y",
+          "nan"
+        ],
+        [
+          "C003",
+          "Meera Nair",
+          "meera.nair@example",
+          "2023-03-09",
+          "India",
+          "29",
+          "64000.0",
+          "Gold",
+          "980.0",
+          "N",
+          "nan"
+        ],
+        [
+          "C004",
+          " Arjun Mehta ",
+          "arjun.mehta@example.com",
+          "2023-03-21",
+          "India",
+          "250",
+          "95000.0",
+          "Bronze",
+          "300.0",
+          "Y",
+          "nan"
+        ],
+        [
+          "C005",
+          "Sara Khan",
+          "sara.khan@example.com",
+          "March 4 2023",
+          "UAE",
+          "38",
+          "nan",
+          "Silver",
+          "610.0",
+          "Y",
+          "nan"
+        ]
+      ]
+    }
+  ],
+  "errors": []
+}

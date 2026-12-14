@@ -1,0 +1,31 @@
+customer_id,full_name,email,signup_date,country,age,annual_income,plan,loyalty_points,is_active,phone
+C001,Asha Verma,asha.verma@example.com,2023-01-15,India,34,85000,Gold,1200,Y,9876500001
+C002,Ravi Kumar,ravi.kumar@example.com,15/02/2023,India,41,120000,Silver,450,Y,
+C003,Meera Nair,meera.nair@example,2023-03-09,India,29,64000,Gold,980,N,
+C004, Arjun Mehta ,arjun.mehta@example.com,2023-03-21,India,250,95000,Bronze,300,Y,
+C005,Sara Khan,sara.khan@example.com,March 4 2023,UAE,38,,Silver,610,Y,
+C006,John Smith,john.smith@example.com,2023-04-11,USA,52,150000,Gold,2200,N,
+C007,Priya Iyer,priya.iyer@example.com,2023-05-02,India,27,72000,Bronze,150,Y,9876500007
+C008,Tom Brown,tom.brown@example.com,2023-05-19,USA,-3,88000,Silver,,Y,
+C009,Lina Haddad,lina.haddad@example.com,2023-06-30,UAE,45,101000,Gold,1500,Y,
+C010,Vikram Rao,vikram.rao@example.com,2023-07-07,India,33,N/A,Bronze,220,yes,9876500010
+C011,Emma Wilson,emma.wilson@example.com,2023-07-22,UK,31,79000,Silver,540,N,
+C012,Kiran Das,kiran.das@example.com,2023-08-01,India,38,67000,Bronze,330,Y,
+C013,Noor Ali,noor.ali@example.com,2023-08-14,UAE,36,93000,Gold,1750,Y,
+C014,Ben Carter,ben.carter@example.com,2023-09-03,USA,48,142000,Silver,800,Y,
+C015,Divya Pillai,divya.pillai@example.com,2023-09-18,India,30,71000,Bronze,160,N,
+C016,Omar Farouk,omar.farouk@example.com,2023-10-05,UAE,41,98000,Gold,1300,Y,
+C017,Grace Lee,grace.lee@example.com,2023-10-24,USA,26,69000,Bronze,90,Y,
+C018,Sanjay Gupta,sanjay.gupta@example.com,2023-11-11,India,57,128000,Silver,910,Y,
+C019,Hannah Muller,hannah.muller@example.com,2023-11-28,UK,35,84000,Gold,1100,Y,
+C020,Rahul Jain,rahul.jain@example.com,2023-12-09,India,39,91000,Bronze,240,N,9876500020
+C021,Asha Verma,asha.verma@example.com,2023-01-15,India,34,85000,Gold,1200,Y,9876500001
+C022,Yusuf Demir,yusuf.demir@example.com,2024-01-06,UK,44,, Silver,700,Y,
+C023,Anita Singh,anita.singh@example.com,2024-01-20,India,32,76000,Bronze,180,Y,9876500023
+C024,Chen Wei,chen.wei@example.com,2024-02-02,USA,37,110000,Gold,1650,Y,
+C025,Fatima Zahra,fatima.zahra@example.com,2024-02-17,UAE,29,58000,Bronze,130,N,
+C026,Rohit Sharma,rohit.sharma@example.com,2024-03-03,India,42,inf,Silver,520,Y,
+C027,Olivia Green,olivia.green@example.com,2024-03-25,USA,33,87000,Gold,1400,Y,
+C028,Deepak Yadav,deepak.yadav@example.com,2024-04-08,India,31,74000,Bronze,210,Y,9876500028
+C029,Maya Patel,maya.patel@example.com,2024-04-30,India,28,66000,Silver,460,Y,
+C030,Leo Martin,leo.martin@example.com,2024-05-14,UK,50,112000,Gold,1900,N,
